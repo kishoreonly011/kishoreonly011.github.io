@@ -35,6 +35,7 @@ Turn waste into useful products and earn from trash.
 ### 3. 💧 Smart Water Leak Detector
 ESP32 + IoT prototype that detects water leaks in real time.
 - 📅 Dec 2026
+- 💻 GitHub: https://github.com/kishoreonly011/Smart-Water-Leak-Detector
 
 ## 📜 Certifications
 - Data Fundamentals - IBM - Nov 2026
