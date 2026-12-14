@@ -2,6 +2,8 @@
 
 **B.Tech AI and Data Science** | KPR Institute of Engineering and Technology, Coimbatore, Tamil Nadu
 
+**[🌐 View My Portfolio](https://kishoreonly011.github.io/portfolio/)**
+
 [LinkedIn](https://linkedin.com/in/kishore-s-6b41b8431) | [GitHub](https://github.com/kishoreonly011) | [Email](mailto:26ad076@kpriet.ac.in)
 
 ## 👋 About Me
